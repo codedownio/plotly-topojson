@@ -1,0 +1,17 @@
+{
+  "name": "@codedown/plotly-topojson",
+  "version": "4.3.1",
+  "description": "The topojson files plotly.js uses for geo traces, repackaged from the plotly.js repository for self-hosting",
+  "keywords": ["plotly", "plotly.js", "topojson", "geo", "maps"],
+  "author": "Tom McLaughlin <pyro777@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/codedownio/plotly-topojson"
+  },
+  "license": "MIT",
+  "files": [
+    "topojson",
+    "LICENSE",
+    "NOTICE.md"
+  ]
+}
